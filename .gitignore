@@ -1,0 +1,47 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.environments
+.env
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints                  
+# Pytest cache
+.cache
+.pytest_cache/
+# Coverage reports
+.coverage
+*.coverage
+# Sphinx documentation
+docs/_build/
+# PyCharm project files
+.idea/
+# VS Code settings
+.vscode/
+# MacOS system files
+.DS_Store
+# Windows system files
+Thumbs.db
+# Logs
+*.log
+# Temporary files
+*.tmp
+*.temp
+# Backup files
+*~
+# Local configuration files
+*.local
+# Database files
+*.sqlite3
+# Docker files
+Dockerfile
+docker-compose.yml
+# Environment variable files
+.env.local
+.env.production         
