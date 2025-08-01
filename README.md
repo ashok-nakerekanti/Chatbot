@@ -1,13 +1,14 @@
-# Deepseek AI Assistant
+# Llama 3 AI Chatbot
 
-This project is a web-based AI chatbot powered by the Llama 3 model via Groq, with a FastAPI backend and a custom-styled HTML/CSS/JavaScript frontend.
+This project is a web-based AI chatbot powered by the Llama 3 model via Groq, featuring a sleek, modern frontend with a glassmorphism design and a robust FastAPI backend.
 
 ## Features
 
-- **Responsive Chat Interface:** A clean and modern chat interface that works on different screen sizes.
-- **AI-Powered Responses:** Utilizes the Llama 3 language model to provide intelligent and conversational responses.
-- **FastAPI Backend:** A high-performance backend built with FastAPI to handle chat requests.
+- **Stunning UI:** A visually impressive chat interface with a glassmorphism effect, animated backgrounds, and smooth message transitions.
+- **AI-Powered Responses:** Utilizes the Llama 3 language model to provide intelligent, conversational, and context-aware responses.
+- **FastAPI Backend:** A high-performance backend built with FastAPI to handle chat requests efficiently.
 - **CORS Enabled:** The backend is configured with CORS middleware to allow requests from any origin, making it easy to integrate with various frontends.
+- **Typing Indicator:** A visual indicator to show when the AI is preparing a response.
 
 ## Technologies Used
 
@@ -20,7 +21,7 @@ This project is a web-based AI chatbot powered by the Llama 3 model via Groq, wi
 
 - **Frontend:**
     - HTML
-    - CSS
+    - CSS (with Google Fonts)
     - JavaScript
 
 - **AI Model:**
